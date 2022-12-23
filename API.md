@@ -1,3 +1,16 @@
+# Core API
+## Overall architecture
+Broadly, the API contains 5 modules:
+```python
+sdkit.models # load/unloading models, downloading known models, scanning models
+sdkit.generate # generating images
+sdkit.filter # face restoration, upscaling
+sdkit.train # model merge, and (in the future) more training methods
+sdkit.utils
+```
+
+And a `sdkit.Context` object is passed around, which encapsulates the data related to the runtime (e.g. `device` and `vram_optimizations`) as well as references to the loaded model files and paths. `Context` is a thread-local object.
+
 ## sdkit.Context
 A thread-local container of data. `Context` is an instance of `threading.local`, so you can set custom attributes like `context.foo = 2` at any time, to track temporary data in a thread-safe manner. This is especially important when using one thread per GPU.
 
@@ -108,3 +121,10 @@ gc() # calls CPU-based GC, as well as torch GC
 
 download_file(url: str, out_path: str) # Downloads large files (without storing them in memory), resumes incomplete downloads, shows progress bar
 ```
+
+# Models DB
+sdkit includes a database of known models and their configurations. This lets you download a known model with a single line of code. You can customize where it downloads models.
+
+Additionally, sdkit will automatically know the configuration for a given model (when loading from disk). For e.g. if an SD 2.1 model is being loaded, sdkit will automatically know to use `fp32` for `attn_precision`. If an SD 2.0 v-type model is being loaded, sdkit will automatically know to use the `v2-inference-v.yaml` configuration. It does this by matching the quick-hash of the given model file, with the list of known quick-hashes.
+
+Custom models need to provide the path to the config file, e.g. `context.model_paths['stable-diffusion'] = 'path/to/config.yaml'`
