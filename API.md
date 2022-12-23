@@ -123,7 +123,7 @@ download_file(url: str, out_path: str) # Downloads large files (without storing 
 ```
 
 # Models DB
-Click here to see the [list of known models](models/models_db).
+Click here to see the [list of known models](https://github.com/easydiffusion/sdkit/tree/main/sdkit/models/models_db).
 
 sdkit includes a database of known models and their configurations. This lets you download a known model with a single line of code. You can customize where it saves the downloaded model.
 
