@@ -2,7 +2,7 @@
 
 # Meta
 * A clean and simple API and implementation, to allow adding new features easily.
-* A single, distributable package that can be installed with `pip install`. That'll install all the dependencies automatically, without requiring you to use conda. (*with the exception of torch and torchvision, since they don't host the CUDA versions on PyPI*)
+* A single, distributable package that can be installed with `pip install`. Conda is not mandatory. `pip install sdkit` will automatically install all the dependencies. (*with the exception of torch and torchvision, since they don't host the CUDA versions on PyPI*)
 
 # Image Generation
 * Stable Diffusion 2.1 support.
