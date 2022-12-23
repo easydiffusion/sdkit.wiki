@@ -1,7 +1,7 @@
 ![t2i](https://raw.githubusercontent.com/Stability-AI/stablediffusion/main/assets/stable-samples/txt2img/768/merged-0006.png)
 
 # Meta
-* A clean and simple API, to allow adding new features easily.
+* A clean and simple API and implementation, to allow adding new features easily.
 * A single, distributable package that can be installed with `pip install`. That'll install all the dependencies automatically, without requiring you to use conda. (*with the exception of torch and torchvision, since they don't host the CUDA versions on PyPI*)
 
 # Image Generation
