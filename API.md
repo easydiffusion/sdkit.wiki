@@ -1,3 +1,5 @@
+**Request for contributors**: Please consider contributing code to make this API doc a sphinx documentation, instead of a wiki page!
+
 # Core API
 ## Overall architecture
 Broadly, the API contains 5 modules:
