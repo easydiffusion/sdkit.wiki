@@ -79,7 +79,7 @@ Methods for merging models. We're looking for code contributions to add training
 merge_models(model0_path: str, model1_path: str, ratio: float, out_path: str, use_fp16=True)
 ```
 
-# sdkit.utils
+## sdkit.utils
 ```python
 log() # a basic logger, tracks INFO, milliseconds, and thread name
 
