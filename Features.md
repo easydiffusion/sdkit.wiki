@@ -12,7 +12,7 @@
 * RealESRGAN (and anime) for upscaling.
 
 # Models
-* Models DB to allow downloading known models with a single line of code.
+* Models DB lets you easily download known models with a single line of code.
 * Models DB allows automatic detection of the config file to use (e.g. for SD 2.1 and 2.0 "v" type models).
 * Fast loading/unloading of VAE models, without needing to reload the entire Stable Diffusion model.
 * Custom models for Stable Diffusion in `.ckpt` or `.safetensors` format.
