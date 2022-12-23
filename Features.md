@@ -30,3 +30,13 @@
 * Support for `.safetensors` file format, for secure model loading.
 * Automatic scanning of Stable Diffusion models before loading them (picklescan).
 * Support for running on multiple GPUs in parallel.
+
+# Upcoming features/roadmap
+📢 We're looking for code contributions for these features (or anything else you'd like to work on):
+- CodeFormer upscaling (please maintain the required copyright notices)
+- Using custom Textual Inversion embeddings
+- Seamless tiling
+- Outpainting
+- Mac support
+- AMD support
+- Allow other samplers for img2img (instead of only DDIM)
