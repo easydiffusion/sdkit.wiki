@@ -76,7 +76,7 @@ generate_images(
 )
 ```
 
-**Supported samplers (14):** "ddim", "plms", "heun", "euler", "euler_a", "dpm2", "dpm2_a", "lms", "dpm_solver_stability", "dpmpp_2s_a", "dpmpp_2m", "dpmpp_sde", "dpm_fast", "dpm_adaptive"
+**Supported samplers (14):** `ddim`, `plms`, `heun`, `euler`, `euler_a`, `dpm2`, `dpm2_a`, `lms`, `dpm_solver_stability`, `dpmpp_2s_a`, `dpmpp_2m`, `dpmpp_sde`, `dpm_fast`, `dpm_adaptive`
 
 **Note**: img2img only supports DDIM. We're looking for code contributions to allow other samplers with img2img.
 
