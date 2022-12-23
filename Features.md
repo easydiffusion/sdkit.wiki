@@ -1,5 +1,3 @@
-Full list of features.
-
 ![t2i](https://raw.githubusercontent.com/Stability-AI/stablediffusion/main/assets/stable-samples/txt2img/768/merged-0006.png)
 
 # Image Generation
