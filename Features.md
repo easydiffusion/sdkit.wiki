@@ -18,7 +18,7 @@
 
 # Image Filters
 * GFPGAN for face restoration.
-* RealESRGAN (and anime) for upscaling.
+* RealESRGAN (and anime) for upscaling. Supports 2x and 4x upscaling.
 
 # Models
 * Models DB lets you easily download known models with a single line of code.
