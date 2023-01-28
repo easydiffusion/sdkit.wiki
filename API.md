@@ -62,8 +62,8 @@ generate_images(
     num_inference_steps: int = 25,
     guidance_scale: float = 7.5,
 
-    init_image = None, # PIL.Image or a base64-encoded string
-    init_image_mask = None, # PIL.Image or a base64-encoded string
+    init_image = None, # string (path to file), or PIL.Image or a base64-encoded string
+    init_image_mask = None, # string (path to file), or PIL.Image or a base64-encoded string
     prompt_strength: float = 0.8,
     preserve_init_image_color_profile = False,
 
