@@ -69,7 +69,7 @@ generate_images(
 
     sampler_name: str = "euler_a", # "ddim", "plms", "heun", "euler", "euler_a", "dpm2", "dpm2_a", "lms",
                                    # "dpm_solver_stability", "dpmpp_2s_a", "dpmpp_2m", "dpmpp_sde", "dpm_fast"
-                                   # "dpm_adaptive"
+                                   # "dpm_adaptive", "unipc_snr", "unipc_tu", "unipc_tq", "unipc_snr_2", "unipc_tu_2"
     hypernetwork_strength: float = 0,
 
     callback=None,
