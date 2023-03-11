@@ -1,5 +1,7 @@
 ![t2i](https://raw.githubusercontent.com/Stability-AI/stablediffusion/main/assets/stable-samples/txt2img/768/merged-0006.png)
 
+Supports: Windows, Linux and Mac.
+
 # Meta
 * A clean and simple API and implementation, to allow adding new features easily.
 * A single, distributable package that can be installed with `pip`. Conda is not mandatory. `pip install sdkit` will automatically install all the dependencies (*with the exception of torch and torchvision, since they don't host the CUDA versions on PyPI*).
@@ -43,6 +45,5 @@
 - Using custom Textual Inversion embeddings
 - Seamless tiling
 - Outpainting
-- Mac support
 - AMD support
 - Allow other samplers for img2img (instead of only DDIM)
