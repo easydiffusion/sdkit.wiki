@@ -72,7 +72,7 @@ generate_images(
                                    # "dpm_adaptive", "unipc_snr", "unipc_tu", "unipc_tq", "unipc_snr_2", "unipc_tu_2"
     hypernetwork_strength: float = 0,
 
-    callback=None,
+    callback=None, # callback(latent_samples: Tensor, step_index: int)
 )
 ```
 
